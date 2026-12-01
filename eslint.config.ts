@@ -1,5 +1,5 @@
 import { globalIgnores } from 'eslint/config'
-import importPlugin from 'eslint-plugin-import'
+import importPlugin from 'eslint-plugin-import-x'
 import react from 'eslint-plugin-react'
 import reactHooks from 'eslint-plugin-react-hooks'
 import simpleImportSort from 'eslint-plugin-simple-import-sort'
@@ -26,15 +26,15 @@ export default [
     files,
     plugins: {
       'unused-imports': unusedImports,
-      import: importPlugin,
+      'import-x': importPlugin,
       react,
       'react-hooks': reactHooks,
     },
     settings: {
-      'import/parsers': {
+      'import-x/parsers': {
         '@typescript-eslint/parser': ['.ts', '.tsx'],
       },
-      'import/resolver': {
+      'import-x/resolver': {
         typescript: {
           project: './tsconfig.json',
         },
@@ -49,8 +49,8 @@ export default [
           fixStyle: 'inline-type-imports',
         },
       ],
-      'import/no-duplicates': ['error', { 'prefer-inline': true }],
-      'import/no-cycle': [
+      'import-x/no-duplicates': ['error', { 'prefer-inline': true }],
+      'import-x/no-cycle': [
         'error',
         {
           ignoreExternal: true,
