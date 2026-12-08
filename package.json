@@ -124,5 +124,11 @@
     "typescript": "^6.0.3",
     "vite": "^8.2.1",
     "vitest": "^4.1.10"
+  },
+  "overrides": {
+    "@vitest/mocker": "4.1.12",
+    "@eslint/eslintrc": {
+      "js-yaml": "4.3.2"
+    }
   }
 }
